@@ -1,5 +1,5 @@
 {
-  "version": "1.5.1",
-  "notes": "v1.5.1: 791 adet yeni taranmış canlı forum IPTV hattı, XHR hızlı doğrulama ve otomatik bulut güncelleme",
-  "updatedAt": "2026-11-29T23:49:39.781Z"
+  "version": "1.5.2",
+  "notes": "v1.5.2: 791 adet yeni canlı taranmış forum IPTV hattı, XHR hızlı doğrulama ve tam otomatik bulut güncelleme.",
+  "updatedAt": "2026-11-29T23:53:00.000Z"
 }
