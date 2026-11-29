@@ -1,0 +1,13 @@
+{
+    "id": "com.hansmart.tv",
+    "version": "1.4.4",
+    "vendor": "HanSmart",
+    "type": "web",
+    "main": "index.html",
+    "title": "HanSmart TV",
+    "icon": "icon.png",
+    "largeIcon": "large-icon.png",
+    "resolution": "1920x1080",
+    "disableBackHistoryAPI": true,
+    "requiredACG": []
+}
