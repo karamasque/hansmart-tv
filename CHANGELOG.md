@@ -4,6 +4,18 @@ Tüm sürümler, yapılan geliştirmeler, hata düzeltmeleri ve sistem mimarisi 
 
 ---
 
+## [1.6.1] — 2026-11-30
+
+### 🚀 Öne Çıkanlar & Yenilikler
+- **Stalker Canlı TV Yayın Oynatımı Kesin Çözümü (Samsung Tizen AVPlayer İzolasyonu):**
+  - **Canlı Yayın Donanım Hattı (`application/vnd.apple.mpegurl`):** Canlı TV kanallarında (`item.kind === 'live'`, `/ch/`, `.ts`, `/live/`) Chromium HTML5 motorunu kilitleyen ve `video.play()` reddine (`NotSupportedError`) sebep olan doğrudan `video.src` ataması ve uyumsuz `video/mp2t` tipi kaldırıldı. Akışlar doğrudan Samsung TV'nin tescilli donanım video işleyicisine (`application/vnd.apple.mpegurl` & `application/x-mpegurl`) devredildi.
+  - **VOD & Canlı Akış Ayrımı:** Filmler ve diziler yerel donanım kod çözücüsü (`video.src`) ile sorunsuz çalışmaya devam ederken, canlı yayınlar özel streaming hattı üzerinden kesintisiz başlatılır hale getirildi.
+  - **Stalker Link Doğallığı & Token İzolasyonu:** `create_link` tarafından üretilen geçici oynatma bağlantılarına API yetki token'ının sorgu parametresi olarak eklenmesi (sunucunun 401/403/404 ile akışı reddetmesine yol açtığı için) kaldırıldı; portalın sunduğu orijinal link korundu.
+  - **Loopback & Port Eşitlemesi:** Döngüsel sunucu adreslerindeki (`localhost`, `127.0.0.1`) dahili proxy portları portalın gerçek açık portuyla eşleştirildi.
+  - **Sessiz Yeniden Başlatma Koruması:** Canlı yayında donanım başlatma gecikmelerinden kaynaklanabilecek ilk `play()` istisnaları ekranda kırmızı uyarı çıkarmadan önce arka planda milisaniyeler içinde otomatik kurtarılacak şekilde yapılandırıldı.
+
+---
+
 ## [1.6.0] — 2026-11-30
 
 ### 🚀 Öne Çıkanlar & Yenilikler
