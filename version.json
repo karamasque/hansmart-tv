@@ -1,5 +1,5 @@
 {
-  "version": "1.6.4",
-  "notes": "v1.6.4: Bağımsız VDS bulut altyapısı (api.hantv.com.tr), canlı cihaz takibi, anlık hesap/liste senkronizasyonu ve sıfır kota sınırı",
-  "updatedAt": "2026-12-01T03:36:36.286Z"
+  "version": "1.6.5",
+  "notes": "v1.6.5: Bağımsız VDS bulut altyapısı (api.hantv.com.tr), canlı cihaz takibi, anlık hesap/liste senkronizasyonu ve sıfır kota sınırı",
+  "updatedAt": "2026-12-01T04:05:59.810Z"
 }
