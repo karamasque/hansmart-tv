@@ -4,6 +4,18 @@ Tüm sürümler, yapılan geliştirmeler, hata düzeltmeleri ve sistem mimarisi 
 
 ---
 
+## [1.6.6] — 2026-12-01
+
+### 🚀 Öne Çıkanlar & Yenilikler
+- **Filmlerde (VOD) Ani Siyah Ekran ve Kopma Kurtarma Motoru:**
+  - **Erken Bitiş (`ended`) Koruması:** IPTV sunucusu film ortasında TCP bağlantısını kapattığında Tizen video motorunun bunu "film bitti" sanıp siyah ekranda durdurması engellendi; filmin son 45 saniyesinden önce gerçekleşen kopmalarda oynatıcı otomatik olarak kaldığı saniyeden yeniden bağlanır.
+  - **VOD Hata ve Donma Kurtarması (`triggerVodReconnect`):** Film/dizi oynarken ağ hatası veya 14 saniyeyi aşan donma oluştuğunda oynatıcı arka planda 6 denemeye kadar kaldığı saniyeye (`currentTime`) dönerek yayını sürdürür.
+  - **MKV / 4K Donanım MIME Desteği:** `.mkv` filmler için `video/mp4` ve `video/x-matroska` kaynak etiketleri yeniden devreye alınarak `application/octet-stream` dönen sunucularda Tizen donanım çözücüsünün düşmesi önlendi.
+  - **Tam Ekran Hata ve Yüklenme Göstergesi:** Tam ekran film izlerken tamponlama sırasında dönen yüklenme çarkı eklendi; kurtarılamayan sunucu hatalarında siyah ekranda sessiz kalmak yerine doğrudan tam ekranda "Yeniden Dene / Geri Dön" uyarı penceresi gösterilmesi sağlandı.
+  - **Tizen Ekran Koruyucu / Güç Kilidi Yenilemesi:** 2 dakikalık kalp atışında `SCREEN_NORMAL` ve `CPU_AWAKE` kilitlerinin her seferinde tazelenmesi sağlandı.
+
+---
+
 ## [1.6.1] — 2026-11-30
 
 ### 🚀 Öne Çıkanlar & Yenilikler
