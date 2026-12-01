@@ -1,5 +1,5 @@
 {
-  "version": "1.6.1",
-  "notes": "v1.6.1 Bulut Güncellemesi: Stalker canlı yayın donanım oynatıcı eşleştirmesi, loopback tam port yönlendirmesi ve token izolasyonu onarıldı!",
-  "updatedAt": "2026-11-30T10:20:00.000Z"
+  "version": "1.6.2",
+  "notes": "v1.6.2: 791 adet yeni taranmış canlı forum IPTV hattı, XHR hızlı doğrulama ve otomatik bulut güncelleme",
+  "updatedAt": "2026-12-01T02:56:39.555Z"
 }
