@@ -1,0 +1,36 @@
+name: Hourly Auto IPTV Scraper
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-iptv:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run IPTV scraper
+        run: npx -y tsx scripts/update-iptv.ts
+
+      - name: Commit and push updated forum-accounts.json
+        run: |
+          if git diff --quiet forum-accounts.json; then
+            echo "No changes to forum-accounts.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add forum-accounts.json
+          git commit -m "chore: hourly auto IPTV update"
+          git push
