@@ -1,6 +1,6 @@
 {
     "id": "com.hansmart.tv",
-    "version": "1.6.9",
+    "version": "1.7.0",
     "vendor": "HanSmart",
     "type": "web",
     "main": "index.html",
