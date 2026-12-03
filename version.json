@@ -1,5 +1,5 @@
 {
-  "version": "1.6.6",
-  "notes": "v1.6.6 Bulut Güncellemesi: Filmlerde ani siyah ekran ve kopma sorununa karşı kaldığı saniyeden otomatik yeniden bağlanma, erken bitiş koruması, MKV/4K MIME desteği ve tam ekran hata/yükleme göstergesi eklendi!",
-  "updatedAt": "2026-12-01T07:58:00.000Z"
+  "version": "1.6.8",
+  "notes": "v1.6.8: Oynatma kararlılığı ve 2 dk güç kilidi düzeltmeleri, Favoriler sekmesi sıralaması (Canlı TV ilk sırada), Önceki/Sonraki Bölüm butonları",
+  "updatedAt": "2026-12-03T08:30:50.666Z"
 }
