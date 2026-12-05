@@ -1,5 +1,5 @@
 {
-  "version": "1.7.2",
-  "notes": "v1.7.2: LG webOS kalıcı IPTV kayıt düzeltmesi (localStorage + IndexedDB), canlı yayın donma koruması ve OTA iyileştirmeleri",
-  "updatedAt": "2026-12-05T05:10:36.833Z"
+  "version": "1.7.3",
+  "notes": "v1.7.3: LG webOS kalıcı IPTV kayıt düzeltmesi (localStorage + IndexedDB), canlı yayın donma koruması ve OTA iyileştirmeleri",
+  "updatedAt": "2026-12-05T09:01:02.457Z"
 }
