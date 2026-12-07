@@ -1,5 +1,5 @@
 {
-  "version": "1.7.6",
-  "notes": "v1.7.6: Listelerim tek satır düzeni, kumanda navigasyonu, hesap bilgisi gösterimi ve bulut senkron iyileştirmeleri",
-  "updatedAt": "2026-12-05T11:25:51.830Z"
+  "version": "1.7.7",
+  "notes": "v1.7.7: Çapraz platform kaldığın yerden devam et, sağlayıcı rozetleri, oynatıcı içi bölüm listesi, akıcı kumanda ve performans iyileştirmeleri",
+  "updatedAt": "2026-12-07T12:54:14.269Z"
 }
