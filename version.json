@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
-  "notes": "v1.8.0: Çapraz platform kaldığın yerden devam et, sağlayıcı rozetleri, oynatıcı içi bölüm listesi, akıcı kumanda ve performans iyileştirmeleri",
-  "updatedAt": "2026-12-07T14:03:30.358Z"
+  "version": "1.8.1",
+  "notes": "v1.8.1: LG webOS ve Samsung TV menü yönlendirme donma düzeltmesi, ses düğümü bellek optimizasyonu ve akıcı liste kaydırma",
+  "updatedAt": "2026-12-08T09:08:36.349Z"
 }
