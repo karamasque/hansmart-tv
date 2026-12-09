@@ -1,5 +1,5 @@
 {
-  "version": "1.8.1",
-  "notes": "v1.8.1: LG webOS ve Samsung TV menü yönlendirme donma düzeltmesi, ses düğümü bellek optimizasyonu ve akıcı liste kaydırma",
-  "updatedAt": "2026-12-08T09:08:36.349Z"
+  "version": "1.8.2",
+  "notes": "v1.8.2: Canlı yayın donma/kesinti kurtarıcı, 1'er kanal geçişi & numara eşitleme, oynatma akıcılığı, Stalker/Xtream tip ve yetim bölüm korumaları",
+  "updatedAt": "2026-12-09T23:26:31.394Z"
 }
