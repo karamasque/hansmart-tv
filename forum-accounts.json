@@ -156,9 +156,9 @@
       "url": "http://mns4k.xyz:8080",
       "username": "BennyZ1",
       "password": "BennyZ12",
-      "description": "mns4k.xyz:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2028-03-21",
+      "description": "mns4k.xyz:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2028-03-21",
       "expiry": "2028-03-21",
-      "statusText": "🟢 Aktif (1/1)"
+      "statusText": "🟢 Aktif (0/1)"
     },
     {
       "id": "forum_s1_1x6c43b_httpserveryasin88xyz",
@@ -197,6 +197,18 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
+      "id": "forum_s1_1jysjw6_http103175129242",
+      "title": "⚡ 103.175.129.242 (1JYSJW6)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://103.175.129.242",
+      "username": "1JYSJW6",
+      "password": "657T1JE",
+      "description": "103.175.129.242 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2028-02-22",
+      "expiry": "2028-02-22",
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
       "id": "forum_s1_chrisz_httpmns4kxyz8080",
       "title": "⚡ mns4k.xyz:8080 (ChrisZ)",
       "badge": "XTREAM · Doğrulandı",
@@ -209,6 +221,18 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
+      "id": "forum_s1_osmanelvis_http8934226312095",
+      "title": "⚡ 89.34.226.31:2095 (OsmanElvis)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://89.34.226.31:2095",
+      "username": "OsmanElvis",
+      "password": "RuZtIpbUTwxK",
+      "description": "89.34.226.31:2095 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-12-21",
+      "expiry": "2027-12-21",
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
       "id": "forum_s1_ismailundemir_http8934226312095",
       "title": "⚡ 89.34.226.31:2095 (ismailundemir)",
       "badge": "XTREAM · Doğrulandı",
@@ -216,9 +240,9 @@
       "url": "http://89.34.226.31:2095",
       "username": "ismailundemir",
       "password": "u0gRBBH9Rt8U",
-      "description": "89.34.226.31:2095 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-12-15",
+      "description": "89.34.226.31:2095 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-12-15",
       "expiry": "2027-12-15",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s1_caneradim64_httpnxt01eu2086",
@@ -266,18 +290,6 @@
       "password": "6464390766",
       "description": "mag4369.xyz aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-12-06",
       "expiry": "2027-12-06",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s1_christos_httpmns4kxyz8080",
-      "title": "⚡ mns4k.xyz:8080 (Christos)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://mns4k.xyz:8080",
-      "username": "Christos",
-      "password": "bGNBwzrz",
-      "description": "mns4k.xyz:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-11-26",
-      "expiry": "2027-11-26",
       "statusText": "🟢 Aktif (0/1)"
     },
     {
@@ -341,15 +353,15 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
-      "id": "forum_s1_nazan_http8934226312095",
-      "title": "⚡ 89.34.226.31:2095 (nazan)",
+      "id": "forum_s1_numanfiliz_http8934226312095",
+      "title": "⚡ 89.34.226.31:2095 (NumanFiliz)",
       "badge": "XTREAM · Doğrulandı",
       "provider": "xtream",
       "url": "http://89.34.226.31:2095",
-      "username": "nazan",
-      "password": "5EN9WQt2nF",
-      "description": "89.34.226.31:2095 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-11-07",
-      "expiry": "2027-11-07",
+      "username": "NumanFiliz",
+      "password": "ZgYta7nCqm",
+      "description": "89.34.226.31:2095 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-11-08",
+      "expiry": "2027-11-08",
       "statusText": "🟢 Aktif (0/1)"
     },
     {
@@ -401,18 +413,6 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
-      "id": "forum_s1_1x1tl3f_http103175129242",
-      "title": "⚡ 103.175.129.242 (1X1TL3F)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://103.175.129.242",
-      "username": "1X1TL3F",
-      "password": "AS4NRVZ",
-      "description": "103.175.129.242 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-10-07",
-      "expiry": "2027-10-07",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
       "id": "forum_s1_rumeysamurat64_http2031432842086",
       "title": "⚡ 203.14.32.84:2086 (rumeysamurat64)",
       "badge": "XTREAM · Doğrulandı",
@@ -437,6 +437,18 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
+      "id": "forum_s1_ozkanadali643564_http2031432842086",
+      "title": "⚡ 203.14.32.84:2086 (ozkanadali643564)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://203.14.32.84:2086",
+      "username": "ozkanadali643564",
+      "password": "us2632ozk",
+      "description": "203.14.32.84:2086 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-30",
+      "expiry": "2027-09-30",
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
       "id": "forum_s1_aliuzundere_httpmns4kxyz8080",
       "title": "⚡ mns4k.xyz:8080 (Aliuzundere)",
       "badge": "XTREAM · Doğrulandı",
@@ -446,6 +458,18 @@
       "password": "Ordu5252",
       "description": "mns4k.xyz:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-26",
       "expiry": "2027-09-26",
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
+      "id": "forum_s1_omersar6435_http2031432842086",
+      "title": "⚡ 203.14.32.84:2086 (omersar6435)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://203.14.32.84:2086",
+      "username": "omersar6435",
+      "password": "s4Eknq",
+      "description": "203.14.32.84:2086 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-23",
+      "expiry": "2027-09-23",
       "statusText": "🟢 Aktif (0/1)"
     },
     {
@@ -461,27 +485,15 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
-      "id": "forum_s1_1c8t38g_http103175129242",
-      "title": "⚡ 103.175.129.242 (1C8T38G)",
+      "id": "forum_s1_mrg212_http8934226312095",
+      "title": "⚡ 89.34.226.31:2095 (mrg212)",
       "badge": "XTREAM · Doğrulandı",
       "provider": "xtream",
-      "url": "http://103.175.129.242",
-      "username": "1C8T38G",
-      "password": "4P48Q6U",
-      "description": "103.175.129.242 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-18",
-      "expiry": "2027-09-18",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s1_1d6c67d5354701f_http103175129242",
-      "title": "⚡ 103.175.129.242 (1D6C67D5354701F)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://103.175.129.242",
-      "username": "1D6C67D5354701F",
-      "password": "762F72DAD220AD3",
-      "description": "103.175.129.242 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-15",
-      "expiry": "2027-09-15",
+      "url": "http://89.34.226.31:2095",
+      "username": "mrg212",
+      "password": "mndvwwSAsK",
+      "description": "89.34.226.31:2095 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-17",
+      "expiry": "2027-09-17",
       "statusText": "🟢 Aktif (0/1)"
     },
     {
@@ -494,18 +506,6 @@
       "password": "B51B125C5551",
       "description": "yasin88.xyz aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-15",
       "expiry": "2027-09-15",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s1_assea1409_http103175129242",
-      "title": "⚡ 103.175.129.242 (assea1409)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://103.175.129.242",
-      "username": "assea1409",
-      "password": "BWM7M3Z",
-      "description": "103.175.129.242 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-14",
-      "expiry": "2027-09-14",
       "statusText": "🟢 Aktif (0/1)"
     },
     {
@@ -564,9 +564,9 @@
       "url": "http://mns4k.xyz:8080",
       "username": "Cahit5689",
       "password": "Vip34",
-      "description": "mns4k.xyz:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-09-11",
+      "description": "mns4k.xyz:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-11",
       "expiry": "2027-09-11",
-      "statusText": "🟢 Aktif (1/1)"
+      "statusText": "🟢 Aktif (0/1)"
     },
     {
       "id": "forum_s1_1f7212552c10607_http103175129242",
@@ -588,9 +588,9 @@
       "url": "http://nxt01.eu:2086",
       "username": "christianufuk",
       "password": "ZwwTMUzh0",
-      "description": "nxt01.eu:2086 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-08-15",
+      "description": "nxt01.eu:2086 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-08-15",
       "expiry": "2027-08-15",
-      "statusText": "🟢 Aktif (1/1)"
+      "statusText": "🟢 Aktif (0/1)"
     },
     {
       "id": "forum_s1_1zt87s9_httpbfree0202com",
@@ -662,9 +662,9 @@
       "url": "http://tvtv0110ndrt.shop:8080",
       "username": "rkn3633",
       "password": "1da912342fc38f99",
-      "description": "tvtv0110ndrt.shop:8080 aktif IPTV yayın hattı. Kota: (0/3). Bitiş: 2031-01-04",
+      "description": "tvtv0110ndrt.shop:8080 aktif IPTV yayın hattı. Kota: (1/3). Bitiş: 2031-01-04",
       "expiry": "2031-01-04",
-      "statusText": "🟢 Aktif (0/3)"
+      "statusText": "🟢 Aktif (1/3)"
     },
     {
       "id": "forum_s2_2frkn9259_httpegapanelshop8080",
@@ -698,9 +698,9 @@
       "url": "http://galamdy.shop:8080",
       "username": "bdllh37445",
       "password": "cn.24042024",
-      "description": "galamdy.shop:8080 aktif IPTV yayın hattı. Kota: (0/2). Bitiş: 2030-04-26",
+      "description": "galamdy.shop:8080 aktif IPTV yayın hattı. Kota: (1/2). Bitiş: 2030-04-26",
       "expiry": "2030-04-26",
-      "statusText": "🟢 Aktif (0/2)"
+      "statusText": "🟢 Aktif (1/2)"
     },
     {
       "id": "forum_s2_slm3572_httpegapanelshop8080",
@@ -818,9 +818,9 @@
       "url": "http://185.233.17.10:8080",
       "username": "Funda",
       "password": "bEDkjS7",
-      "description": "185.233.17.10:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-12-15",
+      "description": "185.233.17.10:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-12-15",
       "expiry": "2027-12-15",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s2_ragip64_httpnxt01eu2086",
@@ -854,9 +854,9 @@
       "url": "http://erciyesdigitalmax.online:8080",
       "username": "sedatkara",
       "password": "29112024tt",
-      "description": "erciyesdigitalmax.online:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-11-29",
+      "description": "erciyesdigitalmax.online:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-11-29",
       "expiry": "2027-11-29",
-      "statusText": "🟢 Aktif (1/1)"
+      "statusText": "🟢 Aktif (0/1)"
     },
     {
       "id": "forum_s2_ahmetkara_httpgalamdyshop8080",
@@ -907,18 +907,6 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
-      "id": "forum_s2_cemalguler_httperciyesdigitalmaxonline8080",
-      "title": "⚡ erciyesdigitalmax.online:8080 (cemalguler)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://erciyesdigitalmax.online:8080",
-      "username": "cemalguler",
-      "password": "mMEFmfEqhb",
-      "description": "erciyesdigitalmax.online:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-11-07",
-      "expiry": "2027-11-07",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
       "id": "forum_s2_polismehmet_httpgalamdyshop8080",
       "title": "⚡ galamdy.shop:8080 (polismehmet)",
       "badge": "XTREAM · Doğrulandı",
@@ -926,9 +914,9 @@
       "url": "http://galamdy.shop:8080",
       "username": "polismehmet",
       "password": "kuekkAHJ9k",
-      "description": "galamdy.shop:8080 aktif IPTV yayın hattı. Kota: (1/2). Bitiş: 2027-11-04",
+      "description": "galamdy.shop:8080 aktif IPTV yayın hattı. Kota: (0/2). Bitiş: 2027-11-04",
       "expiry": "2027-11-04",
-      "statusText": "🟢 Aktif (1/2)"
+      "statusText": "🟢 Aktif (0/2)"
     },
     {
       "id": "forum_s2_polismehmet_httptvtv0110ndrtshop8080",
@@ -938,9 +926,9 @@
       "url": "http://tvtv0110ndrt.shop:8080",
       "username": "polismehmet",
       "password": "kuekkAHJ9k",
-      "description": "tvtv0110ndrt.shop:8080 aktif IPTV yayın hattı. Kota: (1/2). Bitiş: 2027-11-04",
+      "description": "tvtv0110ndrt.shop:8080 aktif IPTV yayın hattı. Kota: (0/2). Bitiş: 2027-11-04",
       "expiry": "2027-11-04",
-      "statusText": "🟢 Aktif (1/2)"
+      "statusText": "🟢 Aktif (0/2)"
     },
     {
       "id": "forum_s2_nurikaday_httperciyesdigitalmaxonline8080",
@@ -1034,9 +1022,9 @@
       "url": "http://app.clubviipxc.com:8080",
       "username": "Cahit5689",
       "password": "Vip34",
-      "description": "app.clubviipxc.com:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-09-11",
+      "description": "app.clubviipxc.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-11",
       "expiry": "2027-09-11",
-      "statusText": "🟢 Aktif (1/1)"
+      "statusText": "🟢 Aktif (0/1)"
     },
     {
       "id": "forum_s2_zrzzvscmtm_httpappclubviipxccom8080",
@@ -1051,16 +1039,16 @@
       "statusText": "🟢 Aktif (1/1)"
     },
     {
-      "id": "forum_s2_rdm0630_httperciyesdigitalmaxonline8080",
-      "title": "⚡ erciyesdigitalmax.online:8080 (rdm0630)",
+      "id": "forum_s2_zrzzvscmtm_httpthprimeecom8080",
+      "title": "⚡ th-primee.com:8080 (ZrzZVsCMtm)",
       "badge": "XTREAM · Doğrulandı",
       "provider": "xtream",
-      "url": "http://erciyesdigitalmax.online:8080",
-      "username": "rdm0630",
-      "password": "tQNkFwqHKa",
-      "description": "erciyesdigitalmax.online:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-04",
-      "expiry": "2027-09-04",
-      "statusText": "🟢 Aktif (0/1)"
+      "url": "http://th-primee.com:8080",
+      "username": "ZrzZVsCMtm",
+      "password": "AYMGnfbgGg",
+      "description": "th-primee.com:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-09-05",
+      "expiry": "2027-09-05",
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s2_a8nxxumeq3_http2knzr20com8080",
@@ -1070,9 +1058,9 @@
       "url": "http://2k.nzr20.com:8080",
       "username": "a8NXXUMeQ3",
       "password": "jQEKV9jc7i",
-      "description": "2k.nzr20.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-01",
+      "description": "2k.nzr20.com:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-09-01",
       "expiry": "2027-09-01",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s2_sadana2026_http25ipeu8000",
@@ -1217,6 +1205,18 @@
       "description": "89.34.226.31:2095 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-08-08",
       "expiry": "2027-08-08",
       "statusText": "🟢 Aktif (0/1)"
+    },
+    {
+      "id": "forum_s2_cihan17_httpgalamdyshop8080",
+      "title": "⚡ galamdy.shop:8080 (cihan17)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://galamdy.shop:8080",
+      "username": "cihan17",
+      "password": "c1915",
+      "description": "galamdy.shop:8080 aktif IPTV yayın hattı. Kota: (0/2). Bitiş: 2027-08-08",
+      "expiry": "2027-08-08",
+      "statusText": "🟢 Aktif (0/2)"
     }
   ],
   "3": [
@@ -1228,9 +1228,9 @@
       "url": "http://egapanel.shop:8080",
       "username": "zn3991",
       "password": "bdDQPJW5y2",
-      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (0/3). Bitiş: 2030-10-19",
+      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (1/3). Bitiş: 2030-10-19",
       "expiry": "2030-10-19",
-      "statusText": "🟢 Aktif (0/3)"
+      "statusText": "🟢 Aktif (1/3)"
     },
     {
       "id": "forum_s3_rsn4195_httpgalamdyshop8080",
@@ -1264,9 +1264,9 @@
       "url": "http://galamdy.shop:8080",
       "username": "57mali3457",
       "password": "mete34575734mete",
-      "description": "galamdy.shop:8080 aktif IPTV yayın hattı. Kota: (0/2). Bitiş: 2028-03-29",
+      "description": "galamdy.shop:8080 aktif IPTV yayın hattı. Kota: (2/2). Bitiş: 2028-03-29",
       "expiry": "2028-03-29",
-      "statusText": "🟢 Aktif (0/2)"
+      "statusText": "🟢 Aktif (2/2)"
     },
     {
       "id": "forum_s3_57mali3457_httpegapanelshop8080",
@@ -1276,9 +1276,9 @@
       "url": "http://egapanel.shop:8080",
       "username": "57mali3457",
       "password": "mete34575734mete",
-      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (0/2). Bitiş: 2028-03-29",
+      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (2/2). Bitiş: 2028-03-29",
       "expiry": "2028-03-29",
-      "statusText": "🟢 Aktif (0/2)"
+      "statusText": "🟢 Aktif (2/2)"
     },
     {
       "id": "forum_s3_emirhan60_httpsxp1tv80",
@@ -1288,9 +1288,33 @@
       "url": "http://s.xp1.tv:80",
       "username": "Emirhan60",
       "password": "gMCzX3s",
-      "description": "s.xp1.tv aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2028-02-23",
+      "description": "s.xp1.tv aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2028-02-23",
       "expiry": "2028-02-23",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
+    },
+    {
+      "id": "forum_s3_funda_httptvmemotvxyz8080",
+      "title": "⚡ tvmemotv.xyz:8080 (Funda)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://tvmemotv.xyz:8080",
+      "username": "Funda",
+      "password": "bEDkjS7",
+      "description": "tvmemotv.xyz:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-12-15",
+      "expiry": "2027-12-15",
+      "statusText": "🟢 Aktif (1/1)"
+    },
+    {
+      "id": "forum_s3_funda_http4kfbproxyz8080",
+      "title": "⚡ 4kfbpro.xyz:8080 (Funda)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://4kfbpro.xyz:8080",
+      "username": "Funda",
+      "password": "bEDkjS7",
+      "description": "4kfbpro.xyz:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-12-15",
+      "expiry": "2027-12-15",
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s3_funda_httpaipanelimshop8080",
@@ -1312,9 +1336,9 @@
       "url": "http://ex1.one:8000",
       "username": "suatwulfrat1212",
       "password": "WZkZYIFyCyvREzQA",
-      "description": "ex1.one:8000 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-12-11",
+      "description": "ex1.one:8000 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-12-11",
       "expiry": "2027-12-11",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s3_asir06_httpproprime8korg8880",
@@ -1324,9 +1348,9 @@
       "url": "http://pro.prime8k.org:8880",
       "username": "Asir06",
       "password": "8TR2ytDWCfQd",
-      "description": "pro.prime8k.org:8880 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-12-11",
+      "description": "pro.prime8k.org:8880 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-12-11",
       "expiry": "2027-12-11",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s3_kadir1_httpvipnzrxx3com8080",
@@ -1348,8 +1372,20 @@
       "url": "http://144.225.12.114:8080",
       "username": "firatt",
       "password": "4dEmfTE2iTNT",
-      "description": "144.225.12.114:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-12-01",
+      "description": "144.225.12.114:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-12-01",
       "expiry": "2027-12-01",
+      "statusText": "🟢 Aktif (1/1)"
+    },
+    {
+      "id": "forum_s3_ayhangoksal27@1125_httpxui2025ios2026vip8080",
+      "title": "⚡ xui2025.ios2026.vip:8080 (ayhangoksal27@1125)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://xui2025.ios2026.vip:8080",
+      "username": "ayhangoksal27@1125",
+      "password": "xuBG8eet0EU6f4",
+      "description": "xui2025.ios2026.vip:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-11-27",
+      "expiry": "2027-11-27",
       "statusText": "🟢 Aktif (0/1)"
     },
     {
@@ -1384,9 +1420,9 @@
       "url": "http://pro.prime8k.org:8880",
       "username": "serdar",
       "password": "mnEEoBBgs4v9Sm",
-      "description": "pro.prime8k.org:8880 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-11-06",
+      "description": "pro.prime8k.org:8880 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-11-06",
       "expiry": "2027-11-06",
-      "statusText": "🟢 Aktif (1/1)"
+      "statusText": "🟢 Aktif (0/1)"
     },
     {
       "id": "forum_s3_abdulkadireryilmaz_httpproprime8korg8880",
@@ -1411,6 +1447,18 @@
       "description": "144.225.12.114:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-10-27",
       "expiry": "2027-10-27",
       "statusText": "🟢 Aktif (0/1)"
+    },
+    {
+      "id": "forum_s3_yasincatmak@261023_httpxui2025ios2026vip8080",
+      "title": "⚡ xui2025.ios2026.vip:8080 (Yasincatmak@261023)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://xui2025.ios2026.vip:8080",
+      "username": "Yasincatmak@261023",
+      "password": "t4ZYRpFADfbKq7",
+      "description": "xui2025.ios2026.vip:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-10-26",
+      "expiry": "2027-10-26",
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s3_hesneinanc_httpex1one8000",
@@ -1456,9 +1504,21 @@
       "url": "http://94.130.11.12:8080",
       "username": "@ParsX0101Restream",
       "password": "cT6AtegZxkCS",
-      "description": "94.130.11.12:8080 aktif IPTV yayın hattı. Kota: (442/2000). Bitiş: 2027-09-30",
+      "description": "94.130.11.12:8080 aktif IPTV yayın hattı. Kota: (419/2000). Bitiş: 2027-09-30",
       "expiry": "2027-09-30",
-      "statusText": "🟢 Aktif (442/2000)"
+      "statusText": "🟢 Aktif (419/2000)"
+    },
+    {
+      "id": "forum_s3_0e37c295bccfd87a_httptvmemotvxyz8080",
+      "title": "⚡ tvmemotv.xyz:8080 (0e37c295bccfd87a)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://tvmemotv.xyz:8080",
+      "username": "0e37c295bccfd87a",
+      "password": "3df4c041c96b7bd2",
+      "description": "tvmemotv.xyz:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-09-25",
+      "expiry": "2027-09-25",
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s3_afraasaf2026_httpgalamdyshop8080",
@@ -1492,9 +1552,9 @@
       "url": "http://galamdy.shop:8080",
       "username": "allayn848",
       "password": "aMPwVzuGht",
-      "description": "galamdy.shop:8080 aktif IPTV yayın hattı. Kota: (2/3). Bitiş: 2027-09-04",
+      "description": "galamdy.shop:8080 aktif IPTV yayın hattı. Kota: (0/3). Bitiş: 2027-09-04",
       "expiry": "2027-09-04",
-      "statusText": "🟢 Aktif (2/3)"
+      "statusText": "🟢 Aktif (0/3)"
     },
     {
       "id": "forum_s3_allayn848_httpegapanelshop8080",
@@ -1504,9 +1564,9 @@
       "url": "http://egapanel.shop:8080",
       "username": "allayn848",
       "password": "aMPwVzuGht",
-      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (2/3). Bitiş: 2027-09-04",
+      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (0/3). Bitiş: 2027-09-04",
       "expiry": "2027-09-04",
-      "statusText": "🟢 Aktif (2/3)"
+      "statusText": "🟢 Aktif (0/3)"
     },
     {
       "id": "forum_s3_gokhanasan23_httpgalamdyshop8080",
@@ -1521,6 +1581,18 @@
       "statusText": "🟢 Aktif (0/2)"
     },
     {
+      "id": "forum_s3_player44jjpro_http4kfbproxyz8080",
+      "title": "⚡ 4kfbpro.xyz:8080 (player44JjPro)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://4kfbpro.xyz:8080",
+      "username": "player44JjPro",
+      "password": "Vyxcj2HgrE",
+      "description": "4kfbpro.xyz:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-07-28",
+      "expiry": "2027-07-28",
+      "statusText": "🟢 Aktif (1/1)"
+    },
+    {
       "id": "forum_s3_muratalkansinan_httpvipnzr20com8080",
       "title": "⚡ vip.nzr20.com:8080 (muratAlkansinan)",
       "badge": "XTREAM · Doğrulandı",
@@ -1528,9 +1600,9 @@
       "url": "http://vip.nzr20.com:8080",
       "username": "muratAlkansinan",
       "password": "4kjpkXszSQ",
-      "description": "vip.nzr20.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-07-19",
+      "description": "vip.nzr20.com:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-07-19",
       "expiry": "2027-07-19",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s3_yahyaakso_httpkafkef4kcom8080",
@@ -1540,9 +1612,9 @@
       "url": "http://kafkef4k.com:8080",
       "username": "Yahyaakso",
       "password": "Yahyaakso21",
-      "description": "kafkef4k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-07-02",
+      "description": "kafkef4k.com:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-07-02",
       "expiry": "2027-07-02",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s3_famutthe_httpmns4kxyz8080",
@@ -1576,9 +1648,9 @@
       "url": "http://s.xp1.tv:80",
       "username": "Kaynana",
       "password": "n96FDSM",
-      "description": "s.xp1.tv aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-05-27",
+      "description": "s.xp1.tv aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-05-27",
       "expiry": "2027-05-27",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s3_yusufbey56_httpgalamdyshop8080",
@@ -1603,6 +1675,18 @@
       "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (1/2). Bitiş: 2027-05-24",
       "expiry": "2027-05-24",
       "statusText": "🟢 Aktif (1/2)"
+    },
+    {
+      "id": "forum_s3_qvu8shykughfkw_httpxui2025ios2026vip8080",
+      "title": "⚡ xui2025.ios2026.vip:8080 (qvU8SHyKugHfkW)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://xui2025.ios2026.vip:8080",
+      "username": "qvU8SHyKugHfkW",
+      "password": "c8QCMRkKAkqvT3",
+      "description": "xui2025.ios2026.vip:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-05-18",
+      "expiry": "2027-05-18",
+      "statusText": "🟢 Aktif (0/1)"
     },
     {
       "id": "forum_s3_8raajurkhw_httpvpnc01live8080",
@@ -1648,7 +1732,19 @@
       "url": "http://144.225.12.114:8080",
       "username": "aliali",
       "password": "Zg8nA8gvNt",
-      "description": "144.225.12.114:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-04-22",
+      "description": "144.225.12.114:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-04-22",
+      "expiry": "2027-04-22",
+      "statusText": "🟢 Aktif (1/1)"
+    },
+    {
+      "id": "forum_s3_8263abb1a0bbf084_http4kfbproxyz8080",
+      "title": "⚡ 4kfbpro.xyz:8080 (8263abb1a0bbf084)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://4kfbpro.xyz:8080",
+      "username": "8263abb1a0bbf084",
+      "password": "242447032ed7f388",
+      "description": "4kfbpro.xyz:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-04-22",
       "expiry": "2027-04-22",
       "statusText": "🟢 Aktif (0/1)"
     },
@@ -1660,9 +1756,9 @@
       "url": "http://144.225.12.114:8080",
       "username": "nedimeundaryan",
       "password": "QrNGZUFBzA",
-      "description": "144.225.12.114:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-04-21",
+      "description": "144.225.12.114:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-04-21",
       "expiry": "2027-04-21",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s3_1234lenz_httpproprime8korg8880",
@@ -1677,6 +1773,18 @@
       "statusText": "🟢 Aktif (1/1)"
     },
     {
+      "id": "forum_s3_8c0ca93c8ety_http4pyrz25xyz8080",
+      "title": "⚡ 4pyrz25.xyz:8080 (8c0ca93c8eTY)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://4pyrz25.xyz:8080",
+      "username": "8c0ca93c8eTY",
+      "password": "0be71cd111SD",
+      "description": "4pyrz25.xyz:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-04-17",
+      "expiry": "2027-04-17",
+      "statusText": "🟢 Aktif (1/1)"
+    },
+    {
       "id": "forum_s3_hwb746..cm_http4pyrz25xyz8080",
       "title": "⚡ 4pyrz25.xyz:8080 (hwb746..CM)",
       "badge": "XTREAM · Doğrulandı",
@@ -1684,9 +1792,21 @@
       "url": "http://4pyrz25.xyz:8080",
       "username": "hwb746..CM",
       "password": "hsQwa71100",
-      "description": "4pyrz25.xyz:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-04-05",
+      "description": "4pyrz25.xyz:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-04-05",
       "expiry": "2027-04-05",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
+    },
+    {
+      "id": "forum_s3_hwb746..cm_httptigervip26xyz8080",
+      "title": "⚡ tigervip26.xyz:8080 (hwb746..CM)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://tigervip26.xyz:8080",
+      "username": "hwb746..CM",
+      "password": "hsQwa71100",
+      "description": "tigervip26.xyz:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-04-05",
+      "expiry": "2027-04-05",
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s3_ferdieniste2903_httpex1one8000",
@@ -1696,129 +1816,9 @@
       "url": "http://ex1.one:8000",
       "username": "Ferdieniste2903",
       "password": "uHT2rFcFTMKM2cy9",
-      "description": "ex1.one:8000 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-29",
+      "description": "ex1.one:8000 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-03-29",
       "expiry": "2027-03-29",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s3_necoda_httpproprime8korg8880",
-      "title": "⚡ pro.prime8k.org:8880 (NecoDA)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://pro.prime8k.org:8880",
-      "username": "NecoDA",
-      "password": "ozH6VX7yejZ9x0",
-      "description": "pro.prime8k.org:8880 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-25",
-      "expiry": "2027-03-25",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s3_me06dtmm_httpmns4kxyz8080",
-      "title": "⚡ mns4k.xyz:8080 (me06DTmm)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://mns4k.xyz:8080",
-      "username": "me06DTmm",
-      "password": "7TQYesAB",
-      "description": "mns4k.xyz:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-03-24",
-      "expiry": "2027-03-24",
       "statusText": "🟢 Aktif (1/1)"
-    },
-    {
-      "id": "forum_s3_andrescherer_httpproprime8korg8880",
-      "title": "⚡ pro.prime8k.org:8880 (andrescherer)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://pro.prime8k.org:8880",
-      "username": "andrescherer",
-      "password": "409681d7fbfdff43",
-      "description": "pro.prime8k.org:8880 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-20",
-      "expiry": "2027-03-20",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s3_kazimkaplan2025_httpvipnzrxx3com8080",
-      "title": "⚡ vip.nzrxx3.com:8080 (Kazimkaplan2025)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://vip.nzrxx3.com:8080",
-      "username": "Kazimkaplan2025",
-      "password": "CMBXrUighoNR",
-      "description": "vip.nzrxx3.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-19",
-      "expiry": "2027-03-19",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s3_xppjrq9x_httpsxp1tv80",
-      "title": "⚡ s.xp1.tv (xPpJrQ9X)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://s.xp1.tv:80",
-      "username": "xPpJrQ9X",
-      "password": "ejDfXZm",
-      "description": "s.xp1.tv aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-14",
-      "expiry": "2027-03-14",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s3_arda07_httpvipnzrxx3com8080",
-      "title": "⚡ vip.nzrxx3.com:8080 (arda07)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://vip.nzrxx3.com:8080",
-      "username": "arda07",
-      "password": "AZajth74Fi",
-      "description": "vip.nzrxx3.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-09",
-      "expiry": "2027-03-09",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s3_denizerdogan_httpproprime8korg8880",
-      "title": "⚡ pro.prime8k.org:8880 (DenizErdogan)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://pro.prime8k.org:8880",
-      "username": "DenizErdogan",
-      "password": "eiwJAynyoEbAie",
-      "description": "pro.prime8k.org:8880 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-04",
-      "expiry": "2027-03-04",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s3_talha@66-1_httpstarbgxyz8080",
-      "title": "⚡ starbg.xyz:8080 (talha@66-1)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://starbg.xyz:8080",
-      "username": "talha@66-1",
-      "password": "KA88FbeNMC2D",
-      "description": "starbg.xyz:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-03",
-      "expiry": "2027-03-03",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s3_fn5pxxjkny_httpvpnc01live8080",
-      "title": "⚡ vpn.c01.live:8080 (FN5pxxJKny)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://vpn.c01.live:8080",
-      "username": "FN5pxxJKny",
-      "password": "uxjKAH3rpP",
-      "description": "vpn.c01.live:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-02-24",
-      "expiry": "2027-02-24",
-      "statusText": "🟢 Aktif (1/1)"
-    },
-    {
-      "id": "forum_s3_nesrin_httpvipnzr20com8080",
-      "title": "⚡ vip.nzr20.com:8080 (Nesrin)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://vip.nzr20.com:8080",
-      "username": "Nesrin",
-      "password": "Viqv3p7Ed5",
-      "description": "vip.nzr20.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-02-21",
-      "expiry": "2027-02-21",
-      "statusText": "🟢 Aktif (0/1)"
     }
   ],
   "4": [
@@ -1866,9 +1866,9 @@
       "url": "http://egapanel.shop:8080",
       "username": "hilmidemir46",
       "password": "46hilmidemir",
-      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (0/3). Bitiş: 2035-10-25",
+      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (1/3). Bitiş: 2035-10-25",
       "expiry": "2035-10-25",
-      "statusText": "🟢 Aktif (0/3)"
+      "statusText": "🟢 Aktif (1/3)"
     },
     {
       "id": "forum_s4_tba27_httpegapanelshop8080",
@@ -2166,9 +2166,9 @@
       "url": "http://egapanel.shop:8080",
       "username": "hn0846",
       "password": "hn00",
-      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (0/3). Bitiş: 2030-09-19",
+      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (1/3). Bitiş: 2030-09-19",
       "expiry": "2030-09-19",
-      "statusText": "🟢 Aktif (0/3)"
+      "statusText": "🟢 Aktif (1/3)"
     },
     {
       "id": "forum_s4_rcn0636_httpegapanelshop8080",
@@ -2310,9 +2310,9 @@
       "url": "http://egapanel.shop:8080",
       "username": "bddhydk8587",
       "password": "e12e7d9f47808f8e",
-      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2030-05-02",
+      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2030-05-02",
       "expiry": "2030-05-02",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s4_bdllh37445_httpegapanelshop8080",
@@ -2322,9 +2322,9 @@
       "url": "http://egapanel.shop:8080",
       "username": "bdllh37445",
       "password": "cn.24042024",
-      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (0/2). Bitiş: 2030-04-26",
+      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (2/2). Bitiş: 2030-04-26",
       "expiry": "2030-04-26",
-      "statusText": "🟢 Aktif (0/2)"
+      "statusText": "🟢 Aktif (2/2)"
     },
     {
       "id": "forum_s4_kty7262_httpegapanelshop8080",
@@ -2334,9 +2334,9 @@
       "url": "http://egapanel.shop:8080",
       "username": "kty7262",
       "password": "hZJMTDJ",
-      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (0/3). Bitiş: 2030-04-20",
+      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (1/3). Bitiş: 2030-04-20",
       "expiry": "2030-04-20",
-      "statusText": "🟢 Aktif (0/3)"
+      "statusText": "🟢 Aktif (1/3)"
     },
     {
       "id": "forum_s4_hrn3484_httpegapanelshop8080",
@@ -2462,6 +2462,18 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
+      "id": "forum_s6_yffyqbp69jfn_http451581841368080",
+      "title": "⚡ 45.158.184.136:8080 (yffyQBp69jfn)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://45.158.184.136:8080",
+      "username": "yffyQBp69jfn",
+      "password": "TkrDd8tnZIXjhDmZ",
+      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-11-21",
+      "expiry": "2027-11-21",
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
       "id": "forum_s6_bp4len4gkp_httphshopfyi8080",
       "title": "⚡ hshop.fyi:8080 (BP4Len4GKP)",
       "badge": "XTREAM · Doğrulandı",
@@ -2474,6 +2486,18 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
+      "id": "forum_s6_necker_httpspacextvlive8080",
+      "title": "⚡ spacextv.live:8080 (Necker)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://spacextv.live:8080",
+      "username": "Necker",
+      "password": "sBzyEwUNz5",
+      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-10-12",
+      "expiry": "2027-10-12",
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
       "id": "forum_s6_isi.guiseppe_http451581841368080",
       "title": "⚡ 45.158.184.136:8080 (isi.GuisePPe)",
       "badge": "XTREAM · Doğrulandı",
@@ -2483,18 +2507,6 @@
       "password": "cqJy3W3",
       "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-10-06",
       "expiry": "2027-10-06",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s6_aliuzundere_httpspacextvlive8080",
-      "title": "⚡ spacextv.live:8080 (Aliuzundere)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://spacextv.live:8080",
-      "username": "Aliuzundere",
-      "password": "Ordu5252",
-      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-09-26",
-      "expiry": "2027-09-26",
       "statusText": "🟢 Aktif (0/1)"
     },
     {
@@ -2522,6 +2534,18 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
+      "id": "forum_s6_mxnzdbwmty_http451581841368080",
+      "title": "⚡ 45.158.184.136:8080 (mXnZdBWMtY)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://45.158.184.136:8080",
+      "username": "mXnZdBWMtY",
+      "password": "T0I6FaDwQJ",
+      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-08-29",
+      "expiry": "2027-08-29",
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
       "id": "forum_s6_benny@sohn43_httpecho8kcom8080",
       "title": "⚡ echo8k.com:8080 (benny@sohn43)",
       "badge": "XTREAM · Doğrulandı",
@@ -2544,6 +2568,30 @@
       "description": "mns4k.xyz:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-08-25",
       "expiry": "2027-08-25",
       "statusText": "🟢 Aktif (0/1)"
+    },
+    {
+      "id": "forum_s6_suat2105_httpspacextvlive8080",
+      "title": "⚡ spacextv.live:8080 (Suat2105)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://spacextv.live:8080",
+      "username": "Suat2105",
+      "password": "t5qHHfC",
+      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-08-24",
+      "expiry": "2027-08-24",
+      "statusText": "🟢 Aktif (1/1)"
+    },
+    {
+      "id": "forum_s6_werner558_http451581841368080",
+      "title": "⚡ 45.158.184.136:8080 (werner558)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://45.158.184.136:8080",
+      "username": "werner558",
+      "password": "bMKAjXKguEnT",
+      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-07-23",
+      "expiry": "2027-07-23",
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s6_km9788cep_httpmrtboxxyz2095",
@@ -2570,18 +2618,6 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
-      "id": "forum_s6_acofreund2_httpspacextvlive8080",
-      "title": "⚡ spacextv.live:8080 (Acofreund2)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://spacextv.live:8080",
-      "username": "Acofreund2",
-      "password": "nSEmduQz86",
-      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-06-13",
-      "expiry": "2027-06-13",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
       "id": "forum_s6_gabig_httpspacextvlive8080",
       "title": "⚡ spacextv.live:8080 (GabiG)",
       "badge": "XTREAM · Doğrulandı",
@@ -2601,9 +2637,9 @@
       "url": "http://mns4k.xyz:8080",
       "username": "anH4hBWm",
       "password": "fPFt8XN",
-      "description": "mns4k.xyz:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-05-16",
+      "description": "mns4k.xyz:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-05-16",
       "expiry": "2027-05-16",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s6_b2utgnsf_httpecho8kcom8080",
@@ -2618,6 +2654,30 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
+      "id": "forum_s6_b2utgnsf_http451581841368080",
+      "title": "⚡ 45.158.184.136:8080 (b2UTGnsF)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://45.158.184.136:8080",
+      "username": "b2UTGnsF",
+      "password": "afsP7zEuUjnJ",
+      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-05-09",
+      "expiry": "2027-05-09",
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
+      "id": "forum_s6_ahmetc38_httpspacextvlive8080",
+      "title": "⚡ spacextv.live:8080 (Ahmetc38)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://spacextv.live:8080",
+      "username": "Ahmetc38",
+      "password": "trWKW94AuGQY",
+      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-05-06",
+      "expiry": "2027-05-06",
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
       "id": "forum_s6_ekymaqyu_http451581841368080",
       "title": "⚡ 45.158.184.136:8080 (ekymaQyu)",
       "badge": "XTREAM · Doğrulandı",
@@ -2627,6 +2687,18 @@
       "password": "f3TWeu1EurhZ",
       "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-04-14",
       "expiry": "2027-04-14",
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
+      "id": "forum_s6_heinzvomtobi_httpspacextvlive8080",
+      "title": "⚡ spacextv.live:8080 (HeinzVomTobi)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://spacextv.live:8080",
+      "username": "HeinzVomTobi",
+      "password": "bkT8K4uKhzs8",
+      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-04-12",
+      "expiry": "2027-04-12",
       "statusText": "🟢 Aktif (0/1)"
     },
     {
@@ -2666,42 +2738,6 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
-      "id": "forum_s6_ayxabgfx4jrtmns_http451581841368080",
-      "title": "⚡ 45.158.184.136:8080 (aYXabGFx4JRTMNS)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://45.158.184.136:8080",
-      "username": "aYXabGFx4JRTMNS",
-      "password": "AVWplZMLJM",
-      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-04-03",
-      "expiry": "2027-04-03",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s6_cw6a68zw_http451581841368080",
-      "title": "⚡ 45.158.184.136:8080 (cW6A68Zw)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://45.158.184.136:8080",
-      "username": "cW6A68Zw",
-      "password": "nbXBhNp",
-      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-04-02",
-      "expiry": "2027-04-02",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s6_rercpxxa_http451581841368080",
-      "title": "⚡ 45.158.184.136:8080 (rErCpxxA)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://45.158.184.136:8080",
-      "username": "rErCpxxA",
-      "password": "egHGEPyjxExY",
-      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-30",
-      "expiry": "2027-03-30",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
       "id": "forum_s6_asbmj2jt_httpecho8kcom8080",
       "title": "⚡ echo8k.com:8080 (asbmj2jT)",
       "badge": "XTREAM · Doğrulandı",
@@ -2709,9 +2745,9 @@
       "url": "http://echo8k.com:8080",
       "username": "asbmj2jT",
       "password": "mFc1GwGCW94M",
-      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-30",
+      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-03-30",
       "expiry": "2027-03-30",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s6_g0htc1ycsr_httpspacextvlive8080",
@@ -2734,6 +2770,18 @@
       "username": "kPD3XYw6sEVF3ME",
       "password": "vKOX8ZXmTT",
       "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-30",
+      "expiry": "2027-03-30",
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
+      "id": "forum_s6_kpd3xyw6sevf3me_http451581841368080",
+      "title": "⚡ 45.158.184.136:8080 (kPD3XYw6sEVF3ME)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://45.158.184.136:8080",
+      "username": "kPD3XYw6sEVF3ME",
+      "password": "vKOX8ZXmTT",
+      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-30",
       "expiry": "2027-03-30",
       "statusText": "🟢 Aktif (0/1)"
     },
@@ -2769,9 +2817,21 @@
       "url": "http://echo8k.com:8080",
       "username": "@alex345d",
       "password": "bjaMW8Q",
-      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-03-17",
+      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-17",
       "expiry": "2027-03-17",
-      "statusText": "🟢 Aktif (1/1)"
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
+      "id": "forum_s6_anis_httpspacextvlive8080",
+      "title": "⚡ spacextv.live:8080 (Anis)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://spacextv.live:8080",
+      "username": "Anis",
+      "password": "mnyZ3Z4",
+      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-17",
+      "expiry": "2027-03-17",
+      "statusText": "🟢 Aktif (0/1)"
     },
     {
       "id": "forum_s6_murattopcu_httpecho8kcom8080",
@@ -2817,9 +2877,9 @@
       "url": "http://echo8k.com:8080",
       "username": "erengencbaba4024",
       "password": "hWezmdrR6CSj",
-      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-03-05",
+      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-03-05",
       "expiry": "2027-03-05",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s6_aliayhan_httpspacextvlive8080",
@@ -2846,30 +2906,6 @@
       "statusText": "🟢 Aktif (1/1)"
     },
     {
-      "id": "forum_s6_ersteracc_http451581841368080",
-      "title": "⚡ 45.158.184.136:8080 (ersteracc)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://45.158.184.136:8080",
-      "username": "ersteracc",
-      "password": "rbachwo",
-      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-02-25",
-      "expiry": "2027-02-25",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s6_meistervonjockel_httpspacextvlive8080",
-      "title": "⚡ spacextv.live:8080 (Meistervonjockel)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://spacextv.live:8080",
-      "username": "Meistervonjockel",
-      "password": "cUfbkNTnB45y",
-      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-02-23",
-      "expiry": "2027-02-23",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
       "id": "forum_s6_lwusjikdntej45hg_httpspacextvlive8080",
       "title": "⚡ spacextv.live:8080 (LwusjIkdNtej45hG)",
       "badge": "XTREAM · Doğrulandı",
@@ -2882,15 +2918,15 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
-      "id": "forum_s6_eeq0sznp1g_http451581841368080",
-      "title": "⚡ 45.158.184.136:8080 (eEq0SznP1g)",
+      "id": "forum_s6_nilsaxmann_httpspacextvlive8080",
+      "title": "⚡ spacextv.live:8080 (Nilsaxmann)",
       "badge": "XTREAM · Doğrulandı",
       "provider": "xtream",
-      "url": "http://45.158.184.136:8080",
-      "username": "eEq0SznP1g",
-      "password": "EJC9wpcLdj",
-      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-02-19",
-      "expiry": "2027-02-19",
+      "url": "http://spacextv.live:8080",
+      "username": "Nilsaxmann",
+      "password": "jgEDjRuasxsY",
+      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-02-17",
+      "expiry": "2027-02-17",
       "statusText": "🟢 Aktif (0/1)"
     },
     {
@@ -2901,9 +2937,9 @@
       "url": "http://echo8k.com:8080",
       "username": "@oguzabiyenge",
       "password": "erxWTwG",
-      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-02-15",
+      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-02-15",
       "expiry": "2027-02-15",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s6_hadiakyildiz_httpecho8kcom8080",
@@ -2913,9 +2949,21 @@
       "url": "http://echo8k.com:8080",
       "username": "Hadiakyildiz",
       "password": "mCPhfCqBgwZM",
-      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-02-14",
+      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-02-14",
       "expiry": "2027-02-14",
-      "statusText": "🟢 Aktif (1/1)"
+      "statusText": "🟢 Aktif (0/1)"
+    },
+    {
+      "id": "forum_s6_kaigrother12_httpspacextvlive8080",
+      "title": "⚡ spacextv.live:8080 (KaiGrother12)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://spacextv.live:8080",
+      "username": "KaiGrother12",
+      "password": "a8b1FAhNB1",
+      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-02-13",
+      "expiry": "2027-02-13",
+      "statusText": "🟢 Aktif (0/1)"
     },
     {
       "id": "forum_s6_alxndrhmbch_httpecho8kcom8080",
@@ -2925,9 +2973,21 @@
       "url": "http://echo8k.com:8080",
       "username": "AlxndrHmbch",
       "password": "bUdnkJ8nr2",
-      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-02-11",
+      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-02-11",
       "expiry": "2027-02-11",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
+    },
+    {
+      "id": "forum_s6_jamwfujm_http451581841368080",
+      "title": "⚡ 45.158.184.136:8080 (jAmWFujm)",
+      "badge": "XTREAM · Doğrulandı",
+      "provider": "xtream",
+      "url": "http://45.158.184.136:8080",
+      "username": "jAmWFujm",
+      "password": "bXBycTGzR3mY",
+      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-02-09",
+      "expiry": "2027-02-09",
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s6_kaigrother10_httpspacextvlive8080",
@@ -2942,87 +3002,27 @@
       "statusText": "🟢 Aktif (0/1)"
     },
     {
-      "id": "forum_s6_daku2021_httpspacextvlive8080",
-      "title": "⚡ spacextv.live:8080 (DAKU2021)",
+      "id": "forum_s6_o5bsh27n_httpmediaplussxyz",
+      "title": "⚡ mediapluss.xyz (O5BsH27n)",
       "badge": "XTREAM · Doğrulandı",
       "provider": "xtream",
-      "url": "http://spacextv.live:8080",
-      "username": "DAKU2021",
-      "password": "qzvSdsbrQj",
-      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-02-03",
-      "expiry": "2027-02-03",
-      "statusText": "🟢 Aktif (0/1)"
+      "url": "http://mediapluss.xyz",
+      "username": "O5BsH27n",
+      "password": "L0ASMAPm",
+      "description": "mediapluss.xyz aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2027-02-08",
+      "expiry": "2027-02-08",
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
-      "id": "forum_s6_kaigrother4_httpspacextvlive8080",
-      "title": "⚡ spacextv.live:8080 (KaiGrother4)",
+      "id": "forum_s6_hyfggprn_http451581841368080",
+      "title": "⚡ 45.158.184.136:8080 (hYfgGprn)",
       "badge": "XTREAM · Doğrulandı",
       "provider": "xtream",
-      "url": "http://spacextv.live:8080",
-      "username": "KaiGrother4",
-      "password": "dm6BDQWF6Y",
-      "description": "spacextv.live:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-01-31",
-      "expiry": "2027-01-31",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s6_xwjjxd7tex_httpmns4kxyz8080",
-      "title": "⚡ mns4k.xyz:8080 (XWJJXd7tex)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://mns4k.xyz:8080",
-      "username": "XWJJXd7tex",
-      "password": "QjD4fVRmtu",
-      "description": "mns4k.xyz:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-01-29",
-      "expiry": "2027-01-29",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s6_dennisanger_httpecho8kcom8080",
-      "title": "⚡ echo8k.com:8080 (Dennisanger)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://echo8k.com:8080",
-      "username": "Dennisanger",
-      "password": "bNqeazcwchXP",
-      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-01-29",
-      "expiry": "2027-01-29",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s6_z9r9ct8njk_httpecho8kcom8080",
-      "title": "⚡ echo8k.com:8080 (z9r9ct8NjK)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://echo8k.com:8080",
-      "username": "z9r9ct8NjK",
-      "password": "rRiY29Zi4s",
-      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-01-29",
-      "expiry": "2027-01-29",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s6_s3r0c4n68_httpecho8kcom8080",
-      "title": "⚡ echo8k.com:8080 (S3r0c4n68)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://echo8k.com:8080",
-      "username": "S3r0c4n68",
-      "password": "nPBF5wH3AnW6",
-      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-01-29",
-      "expiry": "2027-01-29",
-      "statusText": "🟢 Aktif (0/1)"
-    },
-    {
-      "id": "forum_s6_dmzgerrqtml2rar_httpecho8kcom8080",
-      "title": "⚡ echo8k.com:8080 (DMZGerrqTmL2Rar)",
-      "badge": "XTREAM · Doğrulandı",
-      "provider": "xtream",
-      "url": "http://echo8k.com:8080",
-      "username": "DMZGerrqTmL2Rar",
-      "password": "wm7ILSOk7J",
-      "description": "echo8k.com:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-01-28",
-      "expiry": "2027-01-28",
+      "url": "http://45.158.184.136:8080",
+      "username": "hYfgGprn",
+      "password": "a8ZCR94hBBhs",
+      "description": "45.158.184.136:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2027-02-05",
+      "expiry": "2027-02-05",
       "statusText": "🟢 Aktif (0/1)"
     }
   ],
@@ -3047,9 +3047,9 @@
       "url": "http://egapanel.shop:8080",
       "username": "2tlg3747",
       "password": "jTxJYCGWu1",
-      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (0/2). Bitiş: 2028-05-19",
+      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (2/2). Bitiş: 2028-05-19",
       "expiry": "2028-05-19",
-      "statusText": "🟢 Aktif (0/2)"
+      "statusText": "🟢 Aktif (2/2)"
     },
     {
       "id": "forum_s7_vip9881771597909_http31431911258080",
@@ -3059,9 +3059,9 @@
       "url": "http://31.43.191.125:8080",
       "username": "vip9881771597909",
       "password": "72bd518e2662",
-      "description": "31.43.191.125:8080 aktif IPTV yayın hattı. Kota: (0/1). Bitiş: 2028-02-20",
+      "description": "31.43.191.125:8080 aktif IPTV yayın hattı. Kota: (1/1). Bitiş: 2028-02-20",
       "expiry": "2028-02-20",
-      "statusText": "🟢 Aktif (0/1)"
+      "statusText": "🟢 Aktif (1/1)"
     },
     {
       "id": "forum_s7_polismehmet_httpegapanelshop8080",
@@ -3071,9 +3071,9 @@
       "url": "http://egapanel.shop:8080",
       "username": "polismehmet",
       "password": "kuekkAHJ9k",
-      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (4/2). Bitiş: 2027-11-04",
+      "description": "egapanel.shop:8080 aktif IPTV yayın hattı. Kota: (0/2). Bitiş: 2027-11-04",
       "expiry": "2027-11-04",
-      "statusText": "🟢 Aktif (4/2)"
+      "statusText": "🟢 Aktif (0/2)"
     },
     {
       "id": "forum_s7_ozkanozdemir_httpegapanelshop8080",
